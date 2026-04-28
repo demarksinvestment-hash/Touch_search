@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYL Music Request</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="request-screen">
+    <section class="request-card">
+      <h1>STYL Music Request</h1>
+      <p class="request-sub">Request a song for your ride.</p>
+      <label>Song Name</label>
+      <input id="songTitle" placeholder="Example: Essence" />
+      <label>Artist</label>
+      <input id="songArtist" placeholder="Example: Wizkid" />
+      <label>Optional Link</label>
+      <input id="songLink" placeholder="YouTube or Spotify link" />
+      <button id="sendRequestBtn" type="button">Send Request</button>
+      <div id="requestStatus" class="request-status">Ready</div>
+      <p class="request-note">Your chauffeur will review and play approved requests from the STYL dashboard.</p>
+    </section>
+  </main>
+  <script type="module" src="request-firebase.js"></script>
+</body>
+</html>
